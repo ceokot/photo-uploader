@@ -1,0 +1,11 @@
+<resources>
+    <string name="title_browse">Photo Uploader</string>
+    <string name="pending">Pending</string>
+    <string name="uploaded">Uploaded</string>
+    <string name="selected_image">Selected image</string>
+    <string name="no_photos_selected">No photos pending upload</string>
+    <string name="no_photos_uploaded">No photos uploaded</string>
+    <string name="close">Close</string>
+    <string name="upload_progress">%d%%</string>
+    <string name="delete">Delete</string>
+</resources>
