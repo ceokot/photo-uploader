@@ -25,6 +25,12 @@ android {
     }
 }
 
+kotlin {
+    jvmToolchain {
+        languageVersion.set(JavaLanguageVersion.of(21))
+    }
+}
+
 dependencies {
     api(libs.androidx.room.runtime)
     implementation(libs.androidx.room.ktx)

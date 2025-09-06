@@ -45,7 +45,7 @@ Photo-Uploader/
 
 1.  **Clone the Repository**:
     ```bash
-    git clone <repository_url>
+    git clone git@github.com:ceokot/photo-uploader.git
     cd photo-uploader
     ```
 2.  **Firebase Setup**:
@@ -67,6 +67,14 @@ Photo-Uploader/
 
 ### Building from Command Line:
 
+*   To run unit tests (e.g., for debug):
+    ```bash
+    ./gradlew testDebugUnitTest
+    ```
+*   To run instrumented tests (e.g., for debug):
+    ```bash
+    ./gradlew connectedDebugAndroidTest
+    ```
 *   To build an APK (e.g., for debug):
     ```bash
     ./gradlew :app:assembleDebug
