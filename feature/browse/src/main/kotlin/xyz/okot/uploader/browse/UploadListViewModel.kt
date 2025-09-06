@@ -54,7 +54,7 @@ class UploadListViewModel(
         }
     }
 
-    private fun observeUploads() {
+    private fun observeUploads() = viewModelScope.launch {
         observeUploadsJob?.cancel()
         observeUploadsJob = getAllUploadsUseCase()
             .onEach { uploads ->

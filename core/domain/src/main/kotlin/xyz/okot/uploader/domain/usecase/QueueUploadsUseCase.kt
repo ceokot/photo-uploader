@@ -11,9 +11,9 @@ import java.util.UUID
 class QueueUploadsUseCase(
     private val uploadRepository: UploadRepository,
     private val immediateUploadUseCase: ImmediateUploadUseCase,
-    private val ioDispatcher: CoroutineDispatcher = Dispatchers.IO
+    private val defaultDispatcher: CoroutineDispatcher = Dispatchers.Default
 ) {
-    suspend operator fun invoke(uris: List<String>) = withContext(ioDispatcher) {
+    suspend operator fun invoke(uris: List<String>) = withContext(defaultDispatcher) {
         val uploads = uris.map { uri ->
             Upload(
                 id = UUID.randomUUID().toString(),

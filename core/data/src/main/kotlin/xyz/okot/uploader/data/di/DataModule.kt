@@ -25,7 +25,7 @@ val dataModule = module {
         AppDatabase.getDatabase(get())
     }
     single { get<AppDatabase>().uploadDao() }
-    singleOf(::DefaultUploadRepository).bind<UploadRepository>()
+    single { DefaultUploadRepository(get()) }.bind<UploadRepository>()
 
     single { FirebaseStorage.getInstance() }
     single { FirebaseAuth.getInstance() }

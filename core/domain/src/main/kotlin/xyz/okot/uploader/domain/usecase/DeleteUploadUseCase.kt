@@ -8,9 +8,9 @@ import xyz.okot.uploader.domain.model.UploadModel
 
 class DeleteUploadUseCase(
     private val uploadRepository: UploadRepository,
-    private val ioDispatcher: CoroutineDispatcher = Dispatchers.IO
+    private val defaultDispatcher: CoroutineDispatcher = Dispatchers.Default
 ) {
-    suspend operator fun invoke(upload: UploadModel) = withContext(ioDispatcher) {
+    suspend operator fun invoke(upload: UploadModel) = withContext(defaultDispatcher) {
         uploadRepository.delete(upload.id)
     }
 }
